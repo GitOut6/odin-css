@@ -4,15 +4,19 @@ body {
 }
 .header-row {
     display: flex;
+    justify-content: left;
 }
 
 .header-row h4{
     color: white;
-    margin-left: 300px;
+    margin-left: 250px;
 }
 
-.header-row .links {
-    justify-content: end;
+.links {
+    color: white;
+    align-self: center;
+    margin-left: auto;
+    margin-right: 250px;
 }
 
 .top img{
