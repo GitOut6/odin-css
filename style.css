@@ -12,7 +12,7 @@ body {
 }
 
 .header-row .links {
-    align-self: right;
+    justify-content: end;
 }
 
 .top img{
